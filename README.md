@@ -26,14 +26,14 @@ Một skill Claude để tạo khóa e-learning có tương tác. Skill hỏi đ
 
 | Path | Description |
 |---|---|
-| `skill/SKILL.md` | The skill instructions |
-| `assets/Storyboard_ELearning_Template.docx` | The storyboard template used in Step 9 |
-| `assets/wireframe-library.png` | Preview of the 10 wireframe screen types |
-| `scripts/wireframe_lib.py` | Python (Pillow) script that draws the wireframes |
+| `SKILL.md` | The skill instructions |
+| `Storyboard_ELearning_Template.docx` | The storyboard template used in Step 9 |
+| `wireframe-library.png` | Preview of the 10 wireframe screen types |
+| `wireframe_lib.py` | Python (Pillow) script that draws the wireframes |
 
 ### How to use
 
-1. In Claude, create a skill from `skill/SKILL.md` (copy its contents into a new skill named `interactive-e-learning`).
+1. In Claude, create a skill from `SKILL.md` (copy its contents into a new skill named `interactive-e-learning`).
 2. Attach the storyboard template when you start a course, or let the skill use its default structure.
 3. Answer the discovery questions, then review each deliverable the skill sends.
 
@@ -42,14 +42,14 @@ Một skill Claude để tạo khóa e-learning có tương tác. Skill hỏi đ
 ```bash
 pip install pillow
 mkdir output
-python scripts/wireframe_lib.py
+python wireframe_lib.py
 ```
 
 The script needs the Liberation Sans fonts (`/usr/share/fonts/truetype/liberation/`). Change the font path at the top of the script if yours differs.
 
 ### Contributing
 
-Fork the repo, edit `skill/SKILL.md` (or add screen types and templates), and open a pull request. Please:
+Fork the repo, edit `SKILL.md` (or add screen types and templates), and open a pull request. Please:
 - keep the step order and the approval stop before building;
 - do not add real company data, learner data or copyrighted images;
 - note the license of any new asset.
@@ -80,14 +80,14 @@ Choose and add a license file (for example MIT for the skill text, CC BY 4.0 for
 
 | Đường dẫn | Mô tả |
 |---|---|
-| `skill/SKILL.md` | Nội dung hướng dẫn của skill (bản tiếng Anh) |
-| `assets/Storyboard_ELearning_Template.docx` | Template storyboard dùng ở Bước 9 |
-| `assets/wireframe-library.png` | Ảnh xem trước 10 loại màn wireframe |
-| `scripts/wireframe_lib.py` | Script Python (Pillow) vẽ wireframe |
+| `SKILL.md` | Nội dung hướng dẫn của skill (bản tiếng Anh) |
+| `Storyboard_ELearning_Template.docx` | Template storyboard dùng ở Bước 9 |
+| `wireframe-library.png` | Ảnh xem trước 10 loại màn wireframe |
+| `wireframe_lib.py` | Script Python (Pillow) vẽ wireframe |
 
 ### Cách dùng
 
-1. Trong Claude, tạo skill từ `skill/SKILL.md` (sao chép nội dung vào skill mới tên `interactive-e-learning`).
+1. Trong Claude, tạo skill từ `SKILL.md` (sao chép nội dung vào skill mới tên `interactive-e-learning`).
 2. Đính kèm template storyboard khi bắt đầu khóa mới, hoặc để skill dùng cấu trúc mặc định.
 3. Trả lời các câu hỏi đào sâu, rồi duyệt từng sản phẩm skill gửi lại.
 
@@ -96,14 +96,14 @@ Choose and add a license file (for example MIT for the skill text, CC BY 4.0 for
 ```bash
 pip install pillow
 mkdir output
-python scripts/wireframe_lib.py
+python wireframe_lib.py
 ```
 
 Script cần font Liberation Sans (`/usr/share/fonts/truetype/liberation/`). Đổi đường dẫn font ở đầu script nếu máy bạn khác.
 
 ### Đóng góp
 
-Fork repo, sửa `skill/SKILL.md` (hoặc thêm loại màn và template), rồi gửi pull request. Xin lưu ý:
+Fork repo, sửa `SKILL.md` (hoặc thêm loại màn và template), rồi gửi pull request. Xin lưu ý:
 - giữ nguyên thứ tự các bước và điểm dừng duyệt trước khi dựng;
 - không đưa dữ liệu thật của công ty, của học viên hay hình có bản quyền;
 - ghi rõ giấy phép của tài nguyên mới thêm vào.
