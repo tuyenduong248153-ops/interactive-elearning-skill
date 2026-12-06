@@ -56,7 +56,7 @@ Fork the repo, edit `SKILL.md` (or add screen types and templates), and open a p
 
 ### License
 
-Choose and add a license file (for example MIT for the skill text, CC BY 4.0 for the template and images) before sharing widely.
+Released under the [MIT License](LICENSE). You may use, copy, modify and share this project, including the skill text, template and scripts, as long as you keep the copyright notice.
 
 ---
 
@@ -110,4 +110,4 @@ Fork repo, sửa `SKILL.md` (hoặc thêm loại màn và template), rồi gửi
 
 ### Giấy phép
 
-Chọn và thêm file giấy phép (ví dụ MIT cho nội dung skill, CC BY 4.0 cho template và hình) trước khi chia sẻ rộng rãi.
+Phát hành theo [giấy phép MIT](LICENSE). Bạn được dùng, sao chép, chỉnh sửa và chia sẻ dự án này, gồm nội dung skill, template và script, miễn là giữ nguyên thông báo bản quyền.
